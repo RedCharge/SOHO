@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="SOHO ACCRA - Ultimate culinary and nightlife destination" />
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', 'sans-serif'],
+            },
+            animation: {
+              'slide-in': 'slide-in 0.8s ease-out forwards',
+              'scale-in': 'scale-in 0.5s ease-out forwards',
+              'spin-slow': 'spin 3s linear infinite',
+              'marquee': 'marquee 30s linear infinite',
+              'ping': 'ping 1s cubic-bezier(0, 0, 0.2, 1) infinite',
+            },
+            keyframes: {
+              'slide-in': {
+                'from': { opacity: '0', transform: 'translateY(30px)' },
+                'to': { opacity: '1', transform: 'translateY(0)' },
+              },
+              'scale-in': {
+                'from': { opacity: '0', transform: 'scale(0.9)' },
+                'to': { opacity: '1', transform: 'scale(1)' },
+              },
+              'marquee': {
+                '0%': { transform: 'translateX(0)' },
+                '100%': { transform: 'translateX(-50%)' },
+              },
+            },
+          }
+        }
+      }
+    </script>
+    
+    <!-- Custom Styles -->
+    <style>
+      /* Hide scrollbar */
+      html {
+        scroll-behavior: smooth;
+        scrollbar-width: none;
+      }
+      
+      html::-webkit-scrollbar {
+        display: none;
+      }
+      
+      /* Selection color */
+      ::selection {
+        background-color: rgba(234, 179, 8, 0.3);
+      }
+      
+      /* Custom cursor */
+      .cursor-none:hover {
+        cursor: none;
+      }
+      
+      /* Image effects */
+      .saturate-130 {
+        filter: saturate(1.3);
+      }
+      
+      .contrast-110 {
+        filter: contrast(1.1);
+      }
+      
+      /* Grain overlay */
+      .grain-overlay {
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.02'/%3E%3C/svg%3E");
+      }
+      
+      /* Text stroke effect */
+      .text-stroke {
+        -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.3);
+        color: transparent;
+      }
+      
+      @media (max-width: 768px) {
+        .text-stroke {
+          -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+        }
+      }
+      
+      /* Mask gradient */
+      .mask-gradient {
+        mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+        -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+      }
+      
+      /* Hide scrollbar for custom scroll areas */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      
+      /* Mix blend mode */
+      .mix-blend-difference {
+        mix-blend-mode: difference;
+      }
+    </style>
+    
+    <title>SOHO ACCRA | Restaurant & Lounge</title>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
